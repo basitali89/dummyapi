@@ -1,0 +1,8 @@
+{
+  "success": true,
+  "message": "Dummy API working",
+  "data": {
+    "id": 1,
+    "name": "Test User"
+  }
+}

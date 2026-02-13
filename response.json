@@ -1,8 +1,11 @@
 {
   "success": true,
   "message": "Dummy API working",
+  "code":200,
+  "error":"",
   "data": {
-    "id": 1,
+    "platformid": 12345,
     "name": "Test User"
   }
+
 }
